@@ -14,7 +14,7 @@ math_verify
 sympy
 
 # ifbench: allenai/IFBench grader stack.
-setuptools<81
+setuptools<85
 absl-py
 langdetect
 nltk
